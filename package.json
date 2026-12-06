@@ -1,0 +1,6 @@
+{
+  "name": "pkai-vercel-cloudflare",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" }
+}
